@@ -26,5 +26,6 @@ Full-stack or frontend roles where I can own features end to end, from API to UI
 
 ## Contact
 
+- Email: [arditvezaj1@gmail.com](mailto:arditvezaj1@gmail.com)
 - LinkedIn: [linkedin.com/in/arditvezaj](https://www.linkedin.com/in/arditvezaj)
 - GitHub: [github.com/arditvezaj](https://github.com/arditvezaj)
