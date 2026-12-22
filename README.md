@@ -4,13 +4,17 @@
 
 ## Flagship projects
 
-| Project | What it is | Live |
-| --- | --- | --- |
-| [**spacex-explorer**](https://github.com/arditvezaj/spacex-explorer) | SpaceX launch browser with server rendering, ISR and virtualized lists. Next.js 16, React 19, TanStack Query, Tailwind CSS 4. | [spacexx-explorer.vercel.app](https://spacexx-explorer.vercel.app) |
-| [**kosovo-leave-calculator**](https://github.com/arditvezaj/kosovo-leave-calculator) | Annual leave calculator based on Kosovo's Labour Law, with an Albanian UI and tested calculation logic. Next.js, TypeScript, Vitest. | [kosovo-leave-calculator.vercel.app](https://kosovo-leave-calculator.vercel.app) |
-| [**destination-search**](https://github.com/arditvezaj/destination-search) | Accessible autocomplete with debounced search, keyboard navigation and Haversine-based nearest places. React, TypeScript. | [search-destinations.vercel.app](https://search-destinations.vercel.app) |
+### 🛒 E-commerce platform
+A complete commerce system, from API to admin panel to mobile shop.
+- [**ecommerce-backend**](https://github.com/arditvezaj/ecommerce-backend): NestJS REST API for the catalog, cart, checkout, orders and roles. Prisma, PostgreSQL, Docker.
+- [**ecommerce-dashboard**](https://github.com/arditvezaj/ecommerce-dashboard): admin dashboard for products, inventory, orders, users and roles. Next.js, TanStack Query, Zustand, Zod.
+- [**ecommerce-app**](https://github.com/arditvezaj/ecommerce-app): customer shopping app. React Native, Expo Router, TypeScript.
 
-Also see the e-commerce platform: [backend](https://github.com/arditvezaj/ecommerce-backend) (NestJS, Prisma, PostgreSQL), [admin dashboard](https://github.com/arditvezaj/ecommerce-dashboard) (Next.js) and [mobile app](https://github.com/arditvezaj/ecommerce-app) (React Native).
+### 🎬 [movie-discovery-app](https://github.com/arditvezaj/movie-discovery-app)
+React Native app for discovering movies, with React Query caching persisted to AsyncStorage and Redux Toolkit for client state. Expo, TypeScript.
+
+### ✅ [task-manager-app](https://github.com/arditvezaj/task-manager-app)
+Offline-first task manager with search, status filters, and add, complete and delete actions, all stored on the device. React Native, Expo Router, TypeScript.
 
 ## Tech stack
 
@@ -20,9 +24,14 @@ Also see the e-commerce platform: [backend](https://github.com/arditvezaj/ecomme
 - **Backend:** Node.js, NestJS, Express, Prisma, PostgreSQL, MongoDB, REST APIs
 - **Tooling:** Docker, Vitest, Git, Vercel
 
-## What I'm looking for
+## How I work
 
-Full-stack or frontend roles where I can own features end to end, from API to UI, on web and mobile. Open to remote work.
+I build and ship complete products, covering the API, the admin dashboard and the mobile app, and I own them from the first database schema to production.
+
+- **With companies:** full-time or contract roles where I take ownership of features across backend, web and mobile.
+- **As a freelancer:** I build web apps, mobile apps and APIs end to end for businesses and founders, from scope to launch.
+
+Have a product to build or a team that needs a full-stack engineer? Let's talk.
 
 ## Contact
 
