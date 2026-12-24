@@ -10,8 +10,8 @@ A complete commerce system, from API to admin panel to mobile shop.
 - [**ecommerce-dashboard**](https://github.com/arditvezaj/ecommerce-dashboard): admin dashboard for products, inventory, orders, users and roles. Next.js, TanStack Query, Zustand, Zod.
 - [**ecommerce-app**](https://github.com/arditvezaj/ecommerce-app): customer shopping app. React Native, Expo Router, TypeScript.
 
-### 🎬 [movie-discovery-app](https://github.com/arditvezaj/movie-discovery-app)
-React Native app for discovering movies, with React Query caching persisted to AsyncStorage and Redux Toolkit for client state. Expo, TypeScript.
+### 📞 [call-center-workspace](https://github.com/arditvezaj/call-center-workspace)
+Call-center CRM with automatic lead scoring, call logging, follow-up reminders and CSV import with duplicate detection. Next.js, TanStack Query, NestJS, Prisma, PostgreSQL.
 
 ### ✅ [task-manager-app](https://github.com/arditvezaj/task-manager-app)
 Offline-first task manager with search, status filters, and add, complete and delete actions, all stored on the device. React Native, Expo Router, TypeScript.
